@@ -5,7 +5,7 @@
 <br>
 Our goal is to create a lightweight, fast simulation OS on Khan Academy using Processing.js with clean source code! Our largest feature is Vocal, an assistant that will help you throughout your day. She can open apps, have a chat, or set a calendar date! 
 <hr>
-[Eclipse OS website](https://www.khanacademy.org/computer-programming/eclipse-os-official-website/6329931326849024?)
+[Eclipse OS website](http://bit.ly/2JGoP4f)
 
 [Eclipse OS discord](https://discord.gg/etFN8K4)
 
