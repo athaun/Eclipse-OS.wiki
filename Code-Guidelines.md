@@ -135,7 +135,4 @@ shellSort([2, 5, 3, 1], 1.2);
 
 ***
 
-
-_If anything is wrong, missing or unclear please contact one of the Eclipse Development team lead developers._
-
-_Refer to the [Google Javascript Style Guide](https://google.github.io/styleguide/javascriptguide.xml) page for more in-depth rules._
+Refer to the [Google Javascript Style Guide](https://google.github.io/styleguide/javascriptguide.xml) page for more in-depth rules.
