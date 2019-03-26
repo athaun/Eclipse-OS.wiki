@@ -1,4 +1,5 @@
 # Comments
+All comments should be written in the sentence case convention.
 ### Single line comments
 All single line comments must be concise and accurate. Single line comments can be used as line-by-line documentation by placing the comment above the code it is describing. Comments are to be written with a single space after double slashes (`//`).
 
@@ -121,7 +122,7 @@ var centeredText = function(string) {
 };
 ```
 ### Parameters
-Parameters should be seperated by a single comma (`,`) and a single space (` `), both when declaring and calling a function. Parameter names should be written in the camel case convention.
+Parameters should be separated by a single comma (`,`) and a single space (` `), both when declaring and calling a function. Parameter names should be written in the camel case convention.
 
 Example:
 ```js
