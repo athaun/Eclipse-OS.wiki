@@ -9,7 +9,7 @@ Example:
 console.log(Date.now());
 ```
 Illegal:
-```js
+```
 console.log(Date.now()); //Print time
 ```
 > Adding comments after the code can make it difficult to work on it in the future.
@@ -38,7 +38,7 @@ Example:
 var maxApplicationLoadTime = 2000;
 ```
 Illegal:
-```js
+```
 var maxappload = 2000;
 ```
 Exception:
@@ -65,7 +65,7 @@ goldenRatio *= 0.5;
 
 ```
 Illegal:
-```js
+```
 var goldenRatio = 1+sqrt( 5 );
 goldenRatio = goldenRatio*1/2;
 ```
@@ -111,12 +111,15 @@ Example:
 To be used for printing important information to the console. Returns text with spaces in front of each sentence to compensate for the length.
 
 Input:
+
 "WARNING\n
 Framerate is critically low."
 
 Output:
+
 "           WARNING\n
 Framerate is critically low"
+
 */
 var centeredText = function(string) {
     . . .
