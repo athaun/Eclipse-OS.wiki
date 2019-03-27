@@ -46,7 +46,7 @@ All constant variables are to be written using the screaming snake case conventi
 ```js
 var PROGRAM_ID = 037192838;
 ```
-> Contants should never be changed in the program.
+> Constants should never be changed in the program.
 ### Declaration
 All variables should be initialized as they are declared. Variables should usually be declared outside the `draw` function. A single space should be before the equal symbol (`=`).
 
@@ -105,17 +105,18 @@ var formattedTime = function() {
 ### Declaration
 All functions should be declared outside of the `draw` function. It is encouraged to have a description comment before the function if neccessary.
 
+Example:
 ```js
 /*
-To be used for printing important information to the console. Returns text with spaces in front of each scentence to compensate for the length.
+To be used for printing important information to the console. Returns text with spaces in front of each sentence to compensate for the length.
 
 Input:
 "WARNING\n
-Frame rate is critically low."
+Framerate is critically low."
 
 Output:
 "           WARNING\n
-Frame rate is critically low"
+Framerate is critically low"
 */
 var centeredText = function(string) {
     . . .
