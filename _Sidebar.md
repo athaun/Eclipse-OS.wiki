@@ -1,0 +1,6 @@
+[Code Guidelines](https://github.com/athaun/Eclipse-OS/wiki/Code-Guidelines)
+* [Comments](https://github.com/athaun/Eclipse-OS/wiki/Code-Guidelines#comments)
+* [Variables](https://github.com/athaun/Eclipse-OS/wiki/Code-Guidelines#comments)
+* [Operators](https://github.com/athaun/Eclipse-OS/wiki/Code-Guidelines#comments)
+* [Brackets](https://github.com/athaun/Eclipse-OS/wiki/Code-Guidelines#comments)
+* [Functions](https://github.com/athaun/Eclipse-OS/wiki/Code-Guidelines#comments)
