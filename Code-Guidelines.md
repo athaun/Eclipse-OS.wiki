@@ -1,4 +1,4 @@
-# Comments
+## Comments
 All comments should be written in the sentence case convention.
 ### Single line comments
 All single line comments must be concise and accurate. Single line comments can be used as line-by-line documentation by placing the comment above the code it is describing. Comments are to be written with a single space after double slashes (`//`).
@@ -29,7 +29,7 @@ Application.prototype.run = function() {
 };
 ```
 
-# Variables
+## Variables
 ### Naming
 All variables should be descriptive as to what they are; no obscure abbreviations are to be used. Variables should be written in camel case.
 
@@ -55,7 +55,7 @@ Example:
 var programState = "loading";
 ```
 
-# Operators
+## Operators
 All operators should always have a space before and after them.
 
 Example:
@@ -81,7 +81,7 @@ var x = 5;
 var y = -x;
 ```
 
-# Brackets
+## Brackets
 There should be no space before or after an opening bracket. All closing brackets should have a single space after them.
 
 Example:
@@ -92,7 +92,7 @@ if(frameCount >= 1000) {
 ```
 > `if` statements should be replaced by `switch` statements where possible.
 
-# Functions
+## Functions
 ### Naming
 Like variables function names should be descriptive as to what they are; no obscure abbreviations are to be used. All functions should be written in the camel case convention.
 
