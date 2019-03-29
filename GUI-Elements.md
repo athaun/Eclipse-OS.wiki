@@ -10,12 +10,19 @@ Example:
 ```js
 var elements = [button1, slider1];
             
-if(mouse.released) {
+if(Mouse.released) {
     elements.forEach(function (element) {
         element.onmouserelease();
     });
 }
 ```
+| Event Name | Processing Function | EOS Equivlant
+| --- | --- | ---|
+| onmousepress | mousePressed | Mouse.pressed |
+| onmouserelease | mouseReleased | Mouse.released |
+| onmousedrag | mouseDragged | Mouse.dragged |
+| onkeypress | keyPressed | Mouse.pressed |
+
 ### Configuration
 Eclipse OS uses the following elements configuration.
 ```js
