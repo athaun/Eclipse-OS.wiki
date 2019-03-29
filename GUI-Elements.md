@@ -21,7 +21,7 @@ if(Mouse.released) {
 | onmousepress | mousePressed | Mouse.pressed |
 | onmouserelease | mouseReleased | Mouse.released |
 | onmousedrag | mouseDragged | Mouse.dragged |
-| onkeypress | keyPressed | Mouse.pressed |
+| onkeypress | keyPressed | Key.pressed |
 
 ### Configuration
 Eclipse OS uses the following elements configuration.
