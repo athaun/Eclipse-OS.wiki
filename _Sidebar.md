@@ -1,8 +1,3 @@
 * [Home](https://github.com/athaun/Eclipse-OS/wiki)
 * [GUI Elements](https://github.com/athaun/Eclipse-OS/wiki/GUI-Elements)
 * [Code Guidelines](https://github.com/athaun/Eclipse-OS/wiki/Code-Guidelines)
-  * [Comments](https://github.com/athaun/Eclipse-OS/wiki/Code-Guidelines#comments)
-  * [Variables](https://github.com/athaun/Eclipse-OS/wiki/Code-Guidelines#variables)
-  * [Operators](https://github.com/athaun/Eclipse-OS/wiki/Code-Guidelines#operators)
-  * [Brackets](https://github.com/athaun/Eclipse-OS/wiki/Code-Guidelines#brackets)
-  * [Functions](https://github.com/athaun/Eclipse-OS/wiki/Code-Guidelines#functions)
