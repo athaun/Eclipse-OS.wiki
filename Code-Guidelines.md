@@ -19,7 +19,7 @@
   * [Inheritance](#inheritance)
 
 ## Comments
-All comments should be written in a descriptive and concise manner using the camel case convention.
+All comments should be written in a descriptive and consise manner using the [scentence case](https://en.wikipedia.org/wiki/Letter_case#Sentence_case) convention.
 ### Single line comments
 Single line comments can be used as line-by-line documentation by placing the comment above the code it is describing. Comments are to be written with a single space after double slashes (`//`).
 
@@ -34,8 +34,8 @@ console.log(Date.now()); //Print time
 ```
 > Adding comments on the same line as the code can make it difficult to work on it in the future.
 
-### Multi-line comments
-Multi-line comments should be placed above the code they are describing and should be used for descriptions that are too complex to be explained in a single line comment. Multi-line comments must be formatted by a line break before and after the comment.
+### Multiline comments
+Multiline comments should be placed above the code they are describing and should be used for descriptions that are too complex to be explained in a single line comment. Multiline comments must be formatted by a line break before and after the comment.
 
 Example:
 ```js
