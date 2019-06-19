@@ -1,1 +1,1 @@
-_If anything is incorrect, missing or unclear please contact one of the Eclipse Development team lead developers here [Github Issues](https://github.com/athaun/Eclipse-OS/issues) or on [discord](https://discord.gg/kCkFQtm). Thanks!_
+If anything is incorrect, missing or unclear please contact one of the Eclipse Development team lead developers via submtting an [issue](https://github.com/athaun/Eclipse-OS/issues) or chat on our [Discord](https://discord.gg/kCkFQtm). Thanks!
