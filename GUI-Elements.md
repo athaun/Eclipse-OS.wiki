@@ -1,5 +1,5 @@
 ### Docs
-Everything but the sections below are the same, refer to the [Simple Element Docs](https://github.com/bhavjitChauhan/Simple-Elements/wiki).
+Everything but the sections below are the same, refer to the [Simple Element Docs](https://github.com/bhavjitChauhan/Simple-Elements/releases/tag/v2.0).
 
 ***
 
