@@ -1,5 +1,6 @@
 
 ##### Table of Contents  
+- [Indentation](#indentation)
 - [Comments](#comments)
   * [Single line comments](#single-line-comments)
   * [Multiline comments](#multiline-comments)
@@ -17,6 +18,13 @@
   * [Declaration](#declaration-2)
   * [Parameters](#parameters-1)
   * [Inheritance](#inheritance)
+
+## Indentation
+All indenting should be done with 4 spaces. Tab characters are not used for indentation.
+
+This is a [controversial topic](https://softwareengineering.stackexchange.com/questions/57/tabs-versus-spaces-what-is-the-proper-indentation-character-for-everything-in-e) within the JavaScript community, but more than anything, consistency is key.
+
+> Note that if you are using the [Khan Academy Extension](https://github.com/ka-extension/ka-extension-ts) this is done automatically when you press the <kbd>TAB</kbd> key.
 
 ## Comments
 All comments should be written in a descriptive and concise manner using the [scentence case](https://en.wikipedia.org/wiki/Letter_case#Sentence_case) convention.
