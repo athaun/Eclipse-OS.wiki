@@ -3,7 +3,7 @@
 - [Indentation](#indentation)
 - [Comments](#comments)
   * [Single line comments](#single-line-comments)
-  * [Multiline comments](#multiline-comments)
+  * [Multi-line comments](#multi-line-comments)
 - [Variables](#variables)
   * [Naming](#naming)
   * [Declaration](#declaration)
