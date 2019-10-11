@@ -8,6 +8,6 @@ Our goal is to create a lightweight, fast simulation OS on Khan Academy using Pr
 * [Website](http://bit.ly/2JGoP4f)
 * [Eclipse discord](https://discord.gg/etFN8K4)
 * [Eclipse OS subscription page](bit.ly/subscribetoEOS)
-* [Vocal w/ voice synthesis and recognition](https://vocal.netlify.com/)
+
 
 
