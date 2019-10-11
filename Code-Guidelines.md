@@ -184,7 +184,7 @@ var MyClass = function() {
 ```
 Object method names should use the [function naming](#naming-1) rules.
 ### Declaration
-All objects should be declared outside of the `draw` function. It is encouraged to have a description comment before the object if necessary. All methods of the class should be declared right after the class declaration.
+All objects should be declared outside of the `draw` function. It is encouraged to have a description comment before the object if necessary. All methods of the class should be declared inside of the class declaration in an effort to keep classes and their methods in one place.
 
 Example:
 ```js
@@ -200,24 +200,14 @@ Usage:
 
 */
 var App = function(code) {
-	. . .
+	this.prototype.draw = function() {
+		. . .
+	};
+	this.prototype.doSomething = function () {
+		. . .
+	};
 };
-App.prototype.draw = function() {
-	. . .
-};
-```
-If an object has multiple methods they should be declared inside a prototype object array.
 
-Example:
-```js
-MyClass.prototype {
-	load: function() {
-		. . .
-	}.
-	draw: function() {
-		. . .
-	}
-};
 ```
 ### Parameters
 Object parameters should use the [function parameter](#parameters) rules.
